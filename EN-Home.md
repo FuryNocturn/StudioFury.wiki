@@ -31,4 +31,4 @@ Learn to use the `Add Entity` + `Smart Saver` combination to register characters
 ### 2. Film Compositing
 Use the Scene Composer to assemble layers with pinpoint accuracy, controlling scales and opacities directly on the GPU.
 
-> **Need quick help?** Check out our [(FAQ)](FAQ-en) section.
+> **Need quick help?** Check out our [(FAQ)](EN-FAQ) section.
