@@ -1,5 +1,3 @@
-## 📑 Personaje y Escenario Persistente 
-
 # 🎓 Tutorial: Creando tu Primer Personaje Persistente
 
 En este tutorial aprenderás la filosofía central de Studio Fury: **"Crea una vez, usa siempre"**. Vamos a generar un personaje, guardarlo y dejarlo listo para usar en múltiples escenas.
