@@ -11,16 +11,13 @@ When you initialize a project with the **`Project Manager`** node (for example, 
 
 ```
 ComfyUI/
-└── output/
-└── StudioFury/ <-- Suite Root Folder
-└── Cyber_City/ <-- Your Current Project
-├── Characters/ # Saved characters (.fury + .png)
-
-├── Scenes/ # Backgrounds and environments (.fury + .png)
-
-├── Renders/ # Final compositions and tests
-
-└── Cache/ # Temporary session data
+   └── output/
+      └── StudioFury/ <-- Suite Root Folder
+         └── Cyber_City/ <-- Your Current Project
+            ├── Characters/ # Saved characters (.fury + .png)
+            ├── Scenes/ # Backgrounds and environments (.fury + .png)
+            ├── Renders/ # Final compositions and tests
+            └── Cache/ # Temporary session data
 ```
 
 Behavior Automatic
