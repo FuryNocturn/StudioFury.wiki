@@ -9,6 +9,7 @@ Studio Fury se basa en el orden, la persistencia de datos y la potencia de proce
 * **[Referencia de Nodos](Guia-de-Nodos)**: Manual detallado de cada herramienta.
 * **[Gestión de Archivos](Gestion-de-Proyectos)**: Cómo organizamos tus personajes y escenas.
 * **[Instalación](Instalacion)**: Requisitos y puesta en marcha.
+* **[Tutorial: Personaje Persistente](Tutorial)**: Un ejemplo de como usar las herramientas.
 
 ---
 
