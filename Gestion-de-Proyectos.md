@@ -49,7 +49,7 @@ Guardar en .fury garantiza la fidelidad total de los datos.
 
 Caso de uso: Creas un personaje hoy. Dentro de tres meses, usas el nodo Asset Loader para cargar ese archivo .fury. El sistema recuperará el espacio latente original, permitiéndote realizar inpainting o variaciones con una precisión matemática del 100%, idéntica al momento en que lo creaste.
 
-🖼️ Archivos Sidecar (.png)
+## 🖼️ Archivos Sidecar (.png)
 Aunque el motor trabaja con .fury, el sistema siempre genera una copia visual en PNG con el mismo nombre.
 
 Propósito: Visualización rápida en el explorador de archivos de tu sistema operativo.
