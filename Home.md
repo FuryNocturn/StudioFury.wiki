@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/FuryNocturn/ComfyUI-Studio-Fury/blob/master/ico/Banner.png?raw=true" alt="Studio Fury Banner" width="100%">
+  <img src="https://github.com/FuryNocturn/StudioFury/blob/master/ico/Banner.png?raw=true" alt="Studio Fury Banner" width="100%">
 
   <br/><br/>
 
