@@ -8,11 +8,11 @@
 
   <br/>
 
-  <a href="https://github.com/FuryNocturn/ComfyUI-Studio-Fury/wiki/Home_es">
+  <a href="https://github.com/FuryNocturn/ComfyUI-Studio-Fury/wiki/ES-Home">
     <img src="https://img.shields.io/badge/ESPAÑOL-Documentación_Oficial-blue?style=for-the-badge&logo=read-the-docs&logoColor=white" height="40" />
   </a>
   
-  &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/FuryNocturn/ComfyUI-Studio-Fury/wiki/Home_en">
+  &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/FuryNocturn/ComfyUI-Studio-Fury/wiki/EN-Home">
     <img src="https://img.shields.io/badge/ENGLISH-Official_Documentation-orange?style=for-the-badge&logo=read-the-docs&logoColor=white" height="40" />
   </a>
 
