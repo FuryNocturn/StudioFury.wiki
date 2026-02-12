@@ -5,11 +5,11 @@ Welcome to the official **Studio Fury** documentation. This suite has been desig
 Studio Fury is built on order, data persistence, and sequential processing power.
 
 ### 🧭 Quick Navigation
-* **[What is SF_LINK?](SF_LINK)**: Understand our "Data Bus" architecture.
-* **[Node Reference](NodeGuide)**: Detailed manual for each tool.
-* **[File Management](Project-Management)**: How we organize your characters and scenes.
-* **[Installation](Installation)**: Requirements and setup.
-* **[Tutorial: Persistent Character](Tutorial-en)**: An example of how to use the tools.
+* **[What is SF_LINK?](EN-SF_LINK)**: Understand our "Data Bus" architecture.
+* **[Node Reference](EN-NodeGuide)**: Detailed manual for each tool.
+* **[File Management](EN-Project-Management)**: How we organize your characters and scenes.
+* **[Installation](EN-Installation)**: Requirements and setup.
+* **[Tutorial: Persistent Character](EN-Tutorial)**: An example of how to use the tools.
 
 ---
 
