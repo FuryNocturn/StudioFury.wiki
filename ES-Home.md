@@ -5,11 +5,11 @@ Bienvenido a la documentación oficial de **Studio Fury**. Esta suite ha sido di
 Studio Fury se basa en el orden, la persistencia de datos y la potencia de procesamiento secuencial.
 
 ### 🧭 Navegación Rápida
-* **[¿Qué es SF_LINK?](Concepto-SF_LINK)**: Entiende nuestra arquitectura de "Bus de Datos".
-* **[Referencia de Nodos](Guia-de-Nodos)**: Manual detallado de cada herramienta.
-* **[Gestión de Archivos](Gestion-de-Proyectos)**: Cómo organizamos tus personajes y escenas.
-* **[Instalación](Instalacion)**: Requisitos y puesta en marcha.
-* **[Tutorial: Personaje Persistente](Tutorial)**: Un ejemplo de como usar las herramientas.
+* **[¿Qué es SF_LINK?](ES-SF_LINK)**: Entiende nuestra arquitectura de "Bus de Datos".
+* **[Referencia de Nodos](ES-Guia-de-Nodos)**: Manual detallado de cada herramienta.
+* **[Gestión de Archivos](ES-Gestion-de-Proyectos)**: Cómo organizamos tus personajes y escenas.
+* **[Instalación](ES-Instalacion)**: Requisitos y puesta en marcha.
+* **[Tutorial: Personaje Persistente](ES-Tutorial)**: Un ejemplo de como usar las herramientas.
 
 ---
 
