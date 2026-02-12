@@ -29,4 +29,4 @@ Aprende a usar el binomio `Add Entity` + `Smart Saver` para registrar personajes
 ### 2. Composición de Cine
 Usa el `Scene Composer` para montar capas con precisión milimétrica, controlando escalas y opacidades directamente en GPU.
 
-> **¿Necesitas ayuda rápida?** Revisa nuestra sección de [Preguntas Frecuentes (FAQ)](FAQ).
+> **¿Necesitas ayuda rápida?** Revisa nuestra sección de [Preguntas Frecuentes (FAQ)](ES-FAQ).
