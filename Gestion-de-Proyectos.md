@@ -24,7 +24,7 @@ Detección: Si las carpetas no existen, el nodo Project Manager las crea al inst
 
 Enrutamiento: El nodo Smart Saver detecta automáticamente si estás guardando un Personaje o una Escena basándose en la información del bus, y envía el archivo a la subcarpeta correcta.
 
-💎 El Formato .fury
+## 💎 El Formato .fury
 La mayoría de los flujos de trabajo de IA guardan una imagen PNG con metadatos incrustados. Esto es útil para compartir, pero insuficiente para la producción profesional.
 
 Studio Fury introduce el archivo .fury como estándar de intercambio.
