@@ -1,8 +1,5 @@
-## 📑 6. Tutorial: Personaje Persistente (`Tutorial-Personaje-Persistente.md`)
+## 📑 Personaje y Escenario Persistente 
 
-Este es el "Hello World" de tu suite. Guía al usuario paso a paso para crear algo que pueda reutilizar.
-
-```markdown
 # 🎓 Tutorial: Creando tu Primer Personaje Persistente
 
 En este tutorial aprenderás la filosofía central de Studio Fury: **"Crea una vez, usa siempre"**. Vamos a generar un personaje, guardarlo y dejarlo listo para usar en múltiples escenas.
