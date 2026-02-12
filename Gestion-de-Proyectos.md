@@ -8,7 +8,7 @@
 
 Cuando inicializas un proyecto con el nodo **`Project Manager`** (por ejemplo, con el nombre `"Cyber_City"`), el sistema genera la siguiente arquitectura en tu disco duro:
 
-```text
+```
 ComfyUI/
 └── output/
     └── StudioFury/              <-- Carpeta Raíz de la Suite
@@ -17,6 +17,8 @@ ComfyUI/
             ├── Scenes/          # Fondos y entornos (.fury + .png)
             ├── Renders/         # Composiciones finales y tests
             └── Cache/           # Datos temporales de sesión
+```
+
 Comportamiento Automático
 Detección: Si las carpetas no existen, el nodo Project Manager las crea al instante.
 
